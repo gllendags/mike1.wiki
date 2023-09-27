@@ -1,4 +1,4 @@
-!
+
 | Ordem | Anotações |
 | --- | --- |
 | 1. | Caio pega as chaves todos os dias. |
