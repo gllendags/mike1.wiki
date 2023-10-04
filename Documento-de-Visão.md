@@ -21,3 +21,8 @@ Nosso projeto visa solucionar este problema por meio da informatização do sist
 | Que afeta | servidores e alunos |
 | O problema seria | Dificuldade de controlar/monitorar entrega das chaves para os servidores  |
 | cujo impacto | atrasar aulas, não ter limpezas dos ambientes, não saber com quem esta a chave, troca de fechadura, e uma boa solução seria = uma aplicação web/mobile para cadastro e dos responsáveis  |
+## 2.3 Instrução de Posição do Produto
+## 3 Descrição da Parte Interresada do produto
+## 4 Visão Geral do produto
+## 4.1 Perspectiva do Produto 
+O sistema irá oferecer uma maneira informatizada e eficiente de controlar a entrada e saída das chaves, existente na instituição. O leitor vai fazer a identificação de cada aluno através da carteirinha, dessa forma os respectivos responsáveis receberão um SMS informando o horário de entrada ou saída das chaves.
