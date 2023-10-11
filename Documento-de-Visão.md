@@ -32,16 +32,16 @@ Nosso projeto visa solucionar este problema por meio da informatização do sist
 | nosso produto  | é uma alternativa funcional para o problema existente. |
 ## 3. Descrição da Parte Interessada do Produto
 ## 3.1 Resumo da Parte Interessada
-| Equipe de desenvolvimento| Descrição | Responsablidade |
+| Equipe de desenvolvimento| Descrição | Responsabilidade |
 | :---         |     :---:      |          ---: |
 | Equipe de Desenvolvimento   | Estudantes do Instituto Federal do Piauí Campus Angical     | Desenvolver e implementar o software    |
-| Equipe de Gestão do Projeto     |  Estudantes do Instituto Federal do Piauí Campus Angical      | Gerir o desenvolvimento do produto identificando o problema e apontando os caminhos e soluções  |
+| Equipe de Gestão do Protejo     |  Estudantes do Instituto Federal do Piauí Campus Angical      | Gerir o desenvolvimento do produto identificando o problema e apontando os caminhos e soluções  |
 | Clientes   | Docentes e Alunos     | Disponibilizar as informações sobre a posse das chaves     |
-## Principais Necessidades da Parte Interessada 
-| Necessidade | Prioridade | Interesses |
-| :---         |     :---:      |          ---: |
-| Identificar a posse das chaves   | alta     | Manter o melhor controle das chaves    |
-| Autorizar a entrega das chaves     | alta     |     |
+## 3.2 Principais Necessidades da Parte Interessada 
+| Necessidade | Prioridade | Interesses | Solução Atual | Soluçao proposta  |
+| :---         |     :---:      |          ---:  |          ---: |          ---: |
+| Identificar a posse das chaves   | alta     | Manter o melhor controle das chaves    |  Método manual e ineficiente, anotando o nome de quem esta coma a posse da chave    |  Exercer uma gerência mais eficiente do fluxo das chaves.      | 
+| Autorizar a entrega das chaves     | alta     | os professores terem acesso as chaves sem terem que se deslocar de um bloco para o outro    |  Ainda não há solução para essa necessidade  | Os responsáveis receberão um e-mail informando a autorização da posse da chave, além de a ferramenta web acessar o historio da posse.     |
 ## 4 Visão Geral do produto
 ## 4.1 Perspectiva do Produto 
- O sistema irá oferecer uma maneira informatizada e eficiente de controlar a entrada, saída e o fluxo das chaves dentro e fora da instituição. As chaves sao catalogadas no software; os guardas, o pessoal da limpeza, professores e monitores podem marcar como "chave pega" na chave do devete; no final do período de aulas o guarda responsável marca se foi entregue todas as chaves que foram pegas; caso não lhes forem entregues, no próprio software diz quem foi a última pessoa a pegar a chave.
+ O sistema irá oferecer uma maneira informatizada e eficiente de controlar a entrada, saída e o fluxo das chaves dentro e fora da instituição. As chaves sao catalogadas no software; os guardas, o pessoal da limpeza, professores e monitores podem marcar como "chave pega" na chave do deteve; no final do período de aulas o guarda responsável marca se foi entregue todas as chaves que foram pegas; caso não lhes forem entregues, no próprio software diz quem foi a última pessoa a pegar a chave.
