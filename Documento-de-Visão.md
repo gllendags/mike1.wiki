@@ -35,4 +35,4 @@ Nosso projeto visa solucionar este problema por meio da informatização do sist
 
 ## 4 Visão Geral do produto
 ## 4.1 Perspectiva do Produto 
-O sistema irá oferecer uma maneira informatizada e eficiente de controlar a entrada e saída das chaves, existente na instituição. O leitor vai fazer a identificação de cada aluno através da carteirinha, dessa forma os respectivos responsáveis receberão um SMS informando o horário de entrada ou saída das chaves.
+ O sistema irá oferecer uma maneira informatizada e eficiente de controlar a entrada, saída e o fluxo das chaves dentro e fora da instituição. As chaves sao catalogadas no software; os guardas, o pessoal da limpeza, professores e monitores podem marcar como "chave pega" na chave do devete; no final do período de aulas o guarda responsável marca se foi entregue todas as chaves que foram pegas; caso não lhes forem entregues, no próprio software diz quem foi a última pessoa a pegar a chave.
