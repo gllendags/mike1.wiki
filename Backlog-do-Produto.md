@@ -12,7 +12,7 @@ Data de inicio: 04/10/2023. Data Fim:xx/xx/2023
 * US02 - Dados.
 * US03 - Facilitaçao do Acesso.
 # Valor Agregado
-*
-*
+* O usuário segurança da guarita conseguirá realizar ações básicas(entrada das chaves, saida das chaves).
+* O usuário segurança irá ter controle de quem pegou as chaves. 
 
 
