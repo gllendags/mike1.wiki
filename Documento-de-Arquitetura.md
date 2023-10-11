@@ -1,6 +1,6 @@
 ## 1. Introdução 
 ## 1.2 Finalidade
-Este documento possui como finalidade a elucidação das questões relacionadas à implementação arquitetural do projeto Escola-X, desenvolvido nas disciplinas de Métodos de Desenvolvimento de Software e Gestão de Portfólios e Projetos de Software, que possui como cliente principal a segurança das chaves.
+Este documento possui como finalidade a elucidação de questões relacionadas ao controle do fluxo de chaves dos laboratórios do IFPI Campus Angical.
 ## 1.2 Escopo
 Este artefato documenta assuntos relacionados a visões de casos de uso e de lógica do projeto.
 ## 2. Visão dos Casos de Uso
@@ -27,8 +27,8 @@ Este artefato documenta assuntos relacionados a visões de casos de uso e de ló
 ## 2.2 Descrições de caso de Uso
 | Caso de Uso  | Descrição |
 | ------------- | ------------- |
-| UC01 - Controlhe das chaves | Acessar quem pegou.  |
+| UC01 - Controle das chaves | Acessar quem pegou.  |
 | UC02 - Limpeza dos laboratórios | Não ter atraso para limpar   |
-| UC02 - Devolução | Entrega das chaves com segurança|
+| UC03 - Devolução | Entrega das chaves com segurança |
 3. Visão Lógica
 3.1 Classe
