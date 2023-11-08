@@ -1,7 +1,9 @@
 ## Projeto Escola X
-O Projeto é running example da disciplina de Análise e Projeto de Sistemas
+O Projeto da disciplina de Análise e Projeto de Sistemas, visando resolver problemas dos usuários em relação à segurança das chaves.  
 ## Equipe
 | Nome | Responsabilidade | GitHub |
 | :---         |     :---:      |          ---: |
-| Glenda   |  Documento de Visão:   |  @gllendags   |
-| Lorrany    | Probelmas/Anotações      | @marialorrany13      |
+| Glenda   |  Wiki, prototipagem das telas   |  @gllendags   |
+| Lorrany    | Documento de Visão       | @marialorrany13      |
+| Jaqueline   | Prototipagem das telas   |  @jaquesjaques   |
+| Kauan  |  Desenvolvimento das telas  |    |
