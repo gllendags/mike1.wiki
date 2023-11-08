@@ -3,7 +3,7 @@ O Projeto da disciplina de Análise e Projeto de Sistemas, visando resolver prob
 ## Equipe
 | Nome | Responsabilidade | GitHub |
 | :---         |     :---:      |          ---: |
-| Glenda   |  Wiki, prototipagem das telas   |  @gllendags   |
-| Lorrany    | Documento de Visão       | @marialorrany13      |
+| Glenda   |  Wiki, prototipagem das telas, Documento de Arquitetura   |  @gllendags   |
+| Lorrany    | Documento de Visão,       | @marialorrany13      |
 | Jaqueline   | Prototipagem das telas   |  @jaquesjaques   |
 | Kauan  |  Desenvolvimento das telas  |    |
