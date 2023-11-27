@@ -13,7 +13,8 @@ Este artefato documenta assuntos relacionados a visões de casos de uso e de ló
 | Zelador | O zelador irá poder limpar o ambiente sem atrasos.  |
 
 ## Visão de Casos de Uso
-![image]![image](https://github.com/gllendags/mike1/assets/144694277/642adee8-1945-4094-83e9-7362bbfd30d8)
+![image](https://github.com/gllendags/mike1/assets/144694277/05b9f18e-0ca5-4320-a346-3cb01fe8e6d1)
+
 
 ## 2.1 Atores de Caso de Uso
 
@@ -30,5 +31,6 @@ Este artefato documenta assuntos relacionados a visões de casos de uso e de ló
 | UC01 - Controle das chaves | Acessar quem pegou.  |
 | UC02 - Limpeza dos laboratórios | Não ter atraso para limpar   |
 | UC03 - Devolução | Entrega das chaves com segurança |
-3. Visão Lógica
-3.1 Classe
+## 3. Visão Lógica
+## 3.1 Classe
+![image](https://github.com/gllendags/mike1/assets/144694277/642adee8-1945-4094-83e9-7362bbfd30d8)
