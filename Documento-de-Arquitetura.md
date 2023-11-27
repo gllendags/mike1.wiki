@@ -13,7 +13,7 @@ Este artefato documenta assuntos relacionados a visões de casos de uso e de ló
 | Zelador | O zelador irá poder limpar o ambiente sem atrasos.  |
 
 ## Visão de Casos de Uso
-![image](https://github.com/gllendags/mike1/assets/144694277/9f9b49d1-4fd8-4ad6-b308-b14db9ac9084)
+![image]![image](https://github.com/gllendags/mike1/assets/144694277/642adee8-1945-4094-83e9-7362bbfd30d8)
 
 ## 2.1 Atores de Caso de Uso
 
