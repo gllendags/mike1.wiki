@@ -52,9 +52,9 @@ Classe: Posse
 
 
 **Responsabilidade:** Em aberto() - Cadastrar a posse de uma chave para um usuário.
-*
-*
-*
+* Verificar as posses sem data de devolução.
+* Criar uma listas de posse em aberto.
+* Exibir os dados da chaves e usuários das lista de posses em aberto.
 
 
 
