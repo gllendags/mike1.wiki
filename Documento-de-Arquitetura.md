@@ -34,3 +34,10 @@ Este artefato documenta assuntos relacionados a visões de casos de uso e de ló
 ## 3. Visão Lógica
 ## 3.1 Classe
 ![image](https://github.com/gllendags/mike1/assets/144694277/642adee8-1945-4094-83e9-7362bbfd30d8)
+## 3.2 Colaboração entre Classes
+* O objetivo deste tópico é apresentar as principais colaborações entre as classes para executar suas funções dentro do sistema.
+## 3.2.1 Cartão CRC
+![POSSE](https://github.com/gllendags/mike1/assets/144694277/11be0302-3460-40dd-b96e-e628f325fe83)
+## 3.2.2 Lógica das Responsabilidades
+Classe: Posse
+Responsabilidade: cadastrar() - Cadastrar a posse de uma chave para um usuário.
