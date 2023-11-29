@@ -40,7 +40,7 @@ Este artefato documenta assuntos relacionados a visões de casos de uso e de ló
 ![POSSE](https://github.com/gllendags/mike1/assets/144694277/11be0302-3460-40dd-b96e-e628f325fe83)
 ## 3.2.2 Lógica das Responsabilidades
 Classe: Posse
-* Responsabilidade: cadastrar() - Cadastrar a posse de uma chave para um usuário.
+Responsabilidade: cadastrar() - Cadastrar a posse de uma chave para um usuário.
 * Criar um objeto usuário com os dados repassados.
 * Criar um objeto chave com os dados repassados.
 * Verificar se o usuário existe.
